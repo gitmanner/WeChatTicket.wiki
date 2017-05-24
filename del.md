@@ -1,1 +1,0 @@
-I have few question about the UserBind.validate_user() response page errno.if raise ValidateError,The page show '出现了奇怪的错误，我们已经记录下来了，请稍后重试。'.It is right result?
